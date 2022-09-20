@@ -1,1 +1,3 @@
-Welcome to the DigestTest wiki!
+# Pages
+- [TheAnimation](https://github.com/AustinEathorne/DigestTest/wiki/The-Animation)
+- [StardustCrusaders](https://github.com/AustinEathorne/DigestTest/wiki/Stardust-Crusaders)
