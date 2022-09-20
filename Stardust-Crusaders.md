@@ -1,3 +1,5 @@
+A list of all the assets found in `/Images/StardustCrusaders/`
+
 [[https://github.com/AustinEathorne/DigestTest/blob/master/Images/StardustCrusaders/Dio.png]]
 ```
 some meta details?
