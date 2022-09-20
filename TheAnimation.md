@@ -2,6 +2,7 @@ A list of all the assets found in `/Images/TheAnimation/`
 
 [[https://github.com/AustinEathorne/DigestTest/blob/master/Images/TheAnimation/DioBrando.png]]
 ```
+Nice Name: Dio Brando
 some meta details?
 Tags?
 ```
