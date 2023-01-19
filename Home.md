@@ -1,1 +1,2 @@
-Welcome to the DigestTest wiki!
+# Table of Contents
+- [Asset Digest](https://github.com/AustinEathorne/DigestTest/wiki/AssetDigest)
