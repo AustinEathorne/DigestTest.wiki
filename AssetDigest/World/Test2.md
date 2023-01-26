@@ -1,8 +1,0 @@
-[Back to Table of Contents](https://github.com/AustinEathorne/DigestTest/wiki/AssetDigest)
-
-
-| Asset | Name | Asset | Name |
-| -- | -- | -- | -- |
-| <a href=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/DioBrando.png><img src=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/DioBrando.png alt=DioBrando title=DioBrando  width="100%" height="100.0%"></a> | DioBrando | <a href=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/JonathanJoestar.png><img src=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/JonathanJoestar.png alt=JonathanJoestar title=JonathanJoestar  width="100%" height="100.0%"></a> | JonathanJoestar |
-| <a href=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/JosephJoestar.png><img src=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/JosephJoestar.png alt=JosephJoestar title=JosephJoestar  width="100%" height="100.0%"></a> | JosephJoestar | <a href=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/RobertSpeedwagon.png><img src=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/RobertSpeedwagon.png alt=RobertSpeedwagon title=RobertSpeedwagon  width="100%" height="100.0%"></a> | RobertSpeedwagon |
-| <a href=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/WillZeppeli.png><img src=https://github.com/AustinEathorne/DigestTest/blob/master/Assets/Images/Test2/WillZeppeli.png alt=WillZeppeli title=WillZeppeli  width="100%" height="100.0%"></a> | WillZeppeli |
